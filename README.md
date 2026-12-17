@@ -43,7 +43,7 @@ For the selected types of applications the functionality of their indication can
 ## Deployment
 
 ```
-$> git clone git@github.com:fica99/ibm-ix-3.git
+$> git clone git@github.com:ficarolls/ibm-ix-3.git
 $> cd ibm-ix-3
 $> docker-compose build
 $> docker-compose up
